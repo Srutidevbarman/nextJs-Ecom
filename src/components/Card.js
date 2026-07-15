@@ -1,6 +1,11 @@
+import Link from "next/link";
+
 const Card = ({ product }) => {
   return (
-    <div className="group overflow-hidden rounded-xl border border-gray-200 bg-white shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-lg">
+    <Link
+      href={`/products/${product.id}`}
+      className="group overflow-hidden rounded-xl border border-gray-200 bg-white shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-lg"
+    >
       {/* Product Image */}
       <div className="h-64 w-full overflow-hidden rounded-t-xl bg-white flex items-center justify-center">
         <img
@@ -45,7 +50,7 @@ const Card = ({ product }) => {
           Add to Cart
         </button>
       </div>
-    </div>
+    </Link>
   );
 };
 

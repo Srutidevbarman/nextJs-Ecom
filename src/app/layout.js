@@ -25,7 +25,7 @@ export default function RootLayout({ children }) {
     >
       <body className="min-h-full flex flex-col">
         <NavBar />
-        {children}
+        <div className="px-4 flex-1">{children}</div>
       </body>
     </html>
   );
