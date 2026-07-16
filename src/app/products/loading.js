@@ -6,10 +6,10 @@ const Loading = () => {
       {Array.from({ length: 8 }).map((_, index) => (
         <div
           key={index}
-          className="flex flex-col overflow-hidden rounded-xl border border-gray-200 bg-white shadow-sm"
+          className="flex flex-col overflow-hidden rounded-xl border border-border bg-card text-card-foreground shadow-sm"
         >
           {/* Image */}
-          <div className="flex h-64 items-center justify-center p-5">
+          <div className="flex h-64 items-center justify-center bg-muted p-5">
             <Skeleton className="h-full w-full rounded-lg" />
           </div>
 
@@ -34,7 +34,7 @@ const Loading = () => {
             </div>
 
             {/* Button */}
-            <Skeleton className="mt-auto h-12 w-full rounded-lg" />
+            <Skeleton className="mt-auto h-11 w-full rounded-lg" />
           </div>
         </div>
       ))}

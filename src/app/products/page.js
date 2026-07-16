@@ -1,5 +1,6 @@
 "use client";
 import Card from "@/components/Card";
+import ProtectedRoute from "@/components/protectedRoute";
 import axios from "axios";
 import React, { useEffect, useState } from "react";
 
@@ -16,11 +17,13 @@ const page = () => {
 
   console.log(products);
   return (
-    <div className="mx-auto grid max-w-7xl grid-cols-1 gap-6 p-6 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4">
-      {products.map((product) => (
-        <Card key={product.id} product={product} />
-      ))}
-    </div>
+    <ProtectedRoute>
+      <div className="mx-auto grid max-w-7xl grid-cols-1 gap-6 p-6 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4">
+        {products.map((product) => (
+          <Card key={product.id} product={product} />
+        ))}
+      </div>
+    </ProtectedRoute>
   );
 };
 
